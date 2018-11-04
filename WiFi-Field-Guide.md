@@ -11,8 +11,8 @@ This is a compiled series of walkthroughs and various tips & tricks for 802.11 c
 
 # Table of Contents
 
-* [Equipment]()
-* [802.11 Basics]()
+* [Equipment](https://github.com/wytshadow/wifi_field_guide/wiki/Equipment)
+* [802.11 Basics](https://github.com/wytshadow/wifi_field_guide/wiki/802.11-Basics)
 * [WiFi Packets]()
 * [Collection]()
   - [Collecting packets in Linux]()
