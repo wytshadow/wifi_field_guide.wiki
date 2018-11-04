@@ -4,6 +4,7 @@
 ## Getting Started
 * [Equipment](https://github.com/wytshadow/wifi_field_guide/wiki/Equipment)
 * [802.11 basics](https://github.com/wytshadow/wifi_field_guide/wiki/802.11-Basics)
+* [Configure Wireless Card]()
 * [WiFi Packets]()
 
 ## Collection
