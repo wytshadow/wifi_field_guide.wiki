@@ -1,5 +1,5 @@
 ## Overview
-* [Home](https://github.com/wytshadow/wifi_methodology/wiki)
+* [Home](https://github.com/wytshadow/wifi_field_guide/wiki/WiFi-Field-Guide)
 
 ## Getting Started
 * [Equipment]()
