@@ -30,7 +30,7 @@
 ||5725-5850|149-165|
 
 ### Output Power
-|Pwr|Band|Freq (GHz)|Band width (MHz)|
+|Pwr|Band|Freq (GHz)|Bandwidth (MHz)|
 |---|----|----|-----|
 |28dBm|11bg|2.4||
 |26dBm|11n|2.4|HT20|
@@ -81,7 +81,7 @@
 ||5725-5850|149-165|
 
 ### Output Power
-|Pwr|Band|Freq (GHz)|Band width (MHz)|
+|Pwr|Band|Freq (GHz)|Bandwidth (MHz)|
 |---|----|----|-----|
 |30dBm|11bg|2.4||
 |28dBm|11n|2.4|HT20|
