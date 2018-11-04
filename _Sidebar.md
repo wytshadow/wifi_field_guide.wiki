@@ -2,7 +2,7 @@
 * [Home](https://github.com/wytshadow/wifi_field_guide/wiki/WiFi-Field-Guide)
 
 ## Getting Started
-* [Equipment]()
+* [Equipment](https://github.com/wytshadow/wifi_field_guide/wiki/Equipment)
 * [802.11 basics]()
 * [WiFi Packets]()
 
