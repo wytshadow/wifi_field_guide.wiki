@@ -116,17 +116,7 @@
 * 802.11ac/a/b/g/n
 
 ### Output Power
-ALFA stopped releasing power details about their products so this is output from iw reg get  
-iw reg get  
-country 00: DFS-UNSET  
-    (2402 - 2472 @ 40), (N/A, 20), (N/A)  
-    (2457 - 2482 @ 40), (N/A, 20), (N/A), NO-IR  
-    (2474 - 2494 @ 20), (N/A, 20), (N/A), NO-OFDM, NO-IR  
-    (5170 - 5250 @ 80), (N/A, 20), (N/A), NO-IR  
-    (5250 - 5330 @ 80), (N/A, 20), (0 ms), DFS, NO-IR  
-    (5490 - 5730 @ 160), (N/A, 20), (0 ms), DFS, NO-IR  
-    (5735 - 5835 @ 80), (N/A, 20), (N/A), NO-IR  
-    (57240 - 63720 @ 2160), (N/A, 0), (N/A)  
+ALFA stopped releasing power details about their products 
 
 ### Data rates
 |Standard|Speeds|
