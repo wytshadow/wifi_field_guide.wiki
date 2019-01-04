@@ -29,8 +29,9 @@ wireshark/tshark filter:
 > wlan.fc.type_subtype eq 4
   
 
-screenshot of probe req in wireshark
-/Users/steven.darracott/Desktop/wifi_methodology/screenshots/wiresharkProbeRequest.png
+Screenshot of Probe Request in wireshark
+
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkProbeRequest.png)
 
 ### Probe Response
 Message from access point to client in response to probe request. Contains all information in Beacon Frame. This is how hidden networks become unhidden.
@@ -39,9 +40,9 @@ wireshark/tshark filter:
 > wlan.fc.type_subtype eq 5
   
 
-screenshot of probe resp in wireshark
-/Users/steven.darracott/Desktop/wifi_methodology/screenshots/wiresharkProbeResponse.png
+Screenshot of Probe Response in wireshark
 
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkProbeResponse.png)
 
 ### Deauthenticate
 Message from access point to client telling it to deauthenticate and disconnect.
