@@ -50,5 +50,6 @@ Message from access point to client telling it to deauthenticate and disconnect.
 wireshark/tshark filter: 
 > wlan.fc.type_subtype eq 12
     
-screenshot of Deauth Frame in wireshark
+Screenshot of Deauth Frame in wireshark
+
 ![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkDeauthFrame.png)
