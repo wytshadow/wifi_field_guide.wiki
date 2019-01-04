@@ -1,0 +1,55 @@
+## WiFi Packets
+
+### Terms
+BSSID: MAC address of access point (AA:BB:CC:DD:EE:FF)  
+ESSID: Name of WiFi Network (Bob's WiFi)   
+Client: Device connecting to WiFi Network  
+Source == Transmitter  
+Destination == Receiver  
+TX = Transmit  
+RX = Receive
+
+### Beacon Frame
+Message from access point containing information about the network including ESSID, BSSID, Authentication, Encryption, Supported Rates, etc.
+
+wireshark/tshark filter: 
+> wlan.fc.type_subtype eq 8 
+ 
+
+
+screenshot of beacon frame in wireshark
+
+[screenshot]
+/Users/steven.darracott/Desktop/wifi_methodology/screenshots/wiresharkBeaconFrame.png
+
+
+
+### Probe Request
+Message sent from client to access points looking for previously connected networks. Contains ESSID.
+
+wireshark/tshark filter: 
+> wlan.fc.type_subtype eq 4
+  
+
+screenshot of probe req in wireshark
+/Users/steven.darracott/Desktop/wifi_methodology/screenshots/wiresharkProbeRequest.png
+
+### Probe Response
+Message from access point to client in response to probe request. Contains all information in Beacon Frame. This is how hidden networks become unhidden.
+  
+wireshark/tshark filter: 
+> wlan.fc.type_subtype eq 5
+  
+
+screenshot of probe resp in wireshark
+/Users/steven.darracott/Desktop/wifi_methodology/screenshots/wiresharkProbeResponse.png
+
+
+### Deauthenticate
+Message from access point to client telling it to deauthenticate and disconnect.
+
+wireshark/tshark filter: 
+> wlan.fc.type_subtype eq 12
+    
+
+screenshot of deauth packet in wireshark.
