@@ -15,6 +15,8 @@ This is a compiled series of walkthroughs and various tips & tricks for 802.11 c
 * [802.11 Basics](https://github.com/wytshadow/wifi_field_guide/wiki/802.11-Basics)
 * [Configure Wireless Card](https://github.com/wytshadow/wifi_field_guide/wiki/Configure-Wireless-Card)
 * [WiFi Packets](https://github.com/wytshadow/wifi_field_guide/wiki/WiFi-Packets)
+* [Authentication]()
+* [Encryption]()
 * [Collection]()
   - [Collecting packets in Linux]()
 * [Attacks]()
