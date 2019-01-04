@@ -21,7 +21,7 @@ screenshot of beacon frame in wireshark
 
 [screenshot]
 
-![https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkBeaconFrame.png]
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkBeaconFrame.png)
 
 
 ### Probe Request
