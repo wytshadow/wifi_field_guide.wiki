@@ -44,7 +44,7 @@ Screenshot of Probe Response in wireshark
 
 ![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkProbeResponse.png)
 
-### Deauthenticate
+### Deauthentication Frame
 Message from access point to client telling it to deauthenticate and disconnect.
 
 wireshark/tshark filter: 
