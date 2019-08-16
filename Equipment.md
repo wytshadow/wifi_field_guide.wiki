@@ -3,7 +3,6 @@
 * [PANDA PAU09 N600](http://www.pandawireless.com/pandaN600ant.htm)
 * [ALFA AWUS051NHv2](https://web.archive.org/web/20171125033539/https://www.alfa.com.tw/products_show.php?pc=67&ps=241)
 * [ALFA AWUS052NH](https://archive.is/FBeIx)
-* [ALFA AWUS036ACH](https://store.rokland.com/products/alfa-awus036ach-802-11ac-high-power-ac1200-dual-band-wifi-usb-adapter)
 * [GM-3N GNSS (GPS) Receiver](https://www.amazon.com/GM-3N-professional-Receiver-adjustable-GPS/dp/B07BPM9C1Q)
 
 ## PANDA PAU09 N600
@@ -135,35 +134,6 @@
 |802.11b|1, 2, 5.5, 11Mbps|
 |802.11g|6, 9, 12, 18, 24, 36, 48, 54Mbps|
 |802.11n|300Mbps|
-
-### Encrypytion
-|Supported types|
-|-----|
-|WEP 64/128|
-|WPA|
-|WPA-PAK|
-|WPA2|
-|802.1x|
-
-## ALFA AWUS036ACH
-
-### Chipset:
-* Ralink RTL88122AU
-
-### Standards:
-* 802.11ac/a/b/g/n
-
-### Output Power
-ALFA stopped releasing power details about their products 
-
-### Data rates
-|Standard|Speeds|
-|-----|-----|
-|802.11a|6, 9, 12, 18, 24, 36, 48, 54MBps|
-|802.11b|1, 2, 5.5, 11Mbps|
-|802.11g|6, 9, 12, 18, 24, 36, 48, 54Mbps|
-|802.11n|300Mbps|
-|802.11ac|867Mbps|
 
 ### Encrypytion
 |Supported types|
