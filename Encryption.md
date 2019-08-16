@@ -3,11 +3,11 @@
 ### Open/None
 No Encryption. Network traffic can be passively intercepted.
 ### WEP
-Wired Equivalent Privacy was the first attempt at encrypting wireless communications. 
+Wired Equivalent Privacy was the first attempt at encrypting wireless communications in 1999. 
 ### WPA/TKIP
-The quick fix for WEP. Wi-Fi Protected Access.
+The quick fix for WEP. Wi-Fi Protected Access was formally adopted in 2003.
 ### WPA2/AES-CCMP
-The wireless encryption standard that replaced WPA1 in 2006.
+The wireless encryption standard that replaced WPA/TKIP in 2006.
 ### WPA Mixed Mode
 Supports WPA1 and WPA2 for backwards compaitibilty.
 ### WPA3/OWE
