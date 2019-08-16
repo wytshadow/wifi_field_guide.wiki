@@ -7,7 +7,7 @@
 * [Configure Wireless Card](https://github.com/wytshadow/wifi_field_guide/wiki/Configure-Wireless-Card)
 * [WiFi Packets](https://github.com/wytshadow/wifi_field_guide/wiki/WiFi-Packets)
 * [Authentication](https://github.com/wytshadow/wifi_field_guide/wiki/Authentication)
-* [Encryption]() 
+* [Encryption](https://github.com/wytshadow/wifi_field_guide/wiki/Encryption) 
 
 ## Collection
 * [Passive Collection]()
