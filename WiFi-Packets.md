@@ -52,4 +52,4 @@ wireshark/tshark filter:
     
 Screenshot of Deauth Frame in wireshark
 
-![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkDeauthFrame.png)
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wctfDeauthFrame.png)
