@@ -63,3 +63,13 @@ wireshark/tshark filter:
 Screenshot of 4-way handshake in wireshark
 
 ![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wctf4wayHandshake.png)
+
+### EAP
+Enterprise authentication
+  
+wireshark/tshark filter: 
+> eap
+
+Screenshot of Auth Request in wireshark
+
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wctfEapAuth.png)
