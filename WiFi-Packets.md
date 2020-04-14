@@ -53,3 +53,13 @@ wireshark/tshark filter:
 Screenshot of Deauth Frame in wireshark
 
 ![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wctfDeauthFrame.png)
+
+### EAPoL
+4-way handshake
+  
+wireshark/tshark filter: 
+> eapol
+
+Screenshot of 4-way handshake in wireshark
+
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wctf4wayHandshake.png)
