@@ -31,7 +31,7 @@ wireshark/tshark filter:
 
 Screenshot of Probe Request in wireshark
 
-![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkProbeRequest.png)
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wctfProbeRequest.png)
 
 ### Probe Response
 Message from access point to client in response to probe request. Contains all information in Beacon Frame. This is how hidden networks become unhidden.
