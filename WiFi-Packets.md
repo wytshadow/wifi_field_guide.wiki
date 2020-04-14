@@ -19,7 +19,7 @@ wireshark/tshark filter:
 
 Screenshot of Beacon Frame in wireshark
 
-![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wiresharkBeaconFrame.png)
+![](https://github.com/wytshadow/wifi_field_guide/blob/master/images/wctfBeaconFrame.png)
 
 
 ### Probe Request
